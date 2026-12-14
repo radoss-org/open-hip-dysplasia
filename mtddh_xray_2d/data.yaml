@@ -1,6 +1,9 @@
-path: /home/adam/protected-experiments/xray-experiments/
-train: yolo_datasets/MTDDH/images
-val: yolo_datasets/MTDDH/images
+# Relative dataset configuration for the full MTDDH pose dataset (1,878 images).
+# For paper reproduction, split data/ using mtddh_xray_2d/dataset_splits.json
+# (40% train / 20% val / 40% test) rather than training and validating on the same folder.
+path: .
+train: data
+val: data
 
 # Keypoints
 kpt_shape: [2, 3]
