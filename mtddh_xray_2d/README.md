@@ -57,7 +57,7 @@ The outlier metadata contains:
 
 These cases remain in the source dataset and split files. For final internal test analysis, 52 test images were excluded: 40 frog-leg views, 10 wrong-body-part images, 1 image with reversed label points, and 1 image with extensive orthopaedic implants.
 
-These outliers can be found in `mtddh_xray_2d/outliers.json`
+All outlier annotations are in `mtddh_xray_2d/outliers.json`, and the exact 52 excluded test IDs with their exclusion reasons are listed in `mtddh_xray_2d/test_exclusions.json`. `mtddh_xray_2d/data.yaml` uses relative paths (`path: .`).
 
 ## Visualising Keypoints
 

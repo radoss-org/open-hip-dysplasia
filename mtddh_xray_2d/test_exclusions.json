@@ -1,0 +1,276 @@
+{
+  "description": "Exact 52 MTDDH test-split images excluded from final internal test analysis (731 -> 679 images; 1,358 hips). Derived from outliers.json intersected with dataset_splits.json[splits][test].",
+  "test_split_total": 731,
+  "excluded_count": 52,
+  "retained_count": 679,
+  "counts_by_reason": {
+    "Known Frog-Leg Views": 40,
+    "Wrong Body Part": 10,
+    "Label Points Wrong Way Round": 1,
+    "Lots of Ortho Implants": 1
+  },
+  "excluded_ids": [
+    "dataset1_train_h113",
+    "dataset1_train_h115",
+    "dataset1_train_h117",
+    "dataset1_train_h120",
+    "dataset1_train_h187",
+    "dataset1_train_h24",
+    "dataset1_train_h303",
+    "dataset1_train_h34",
+    "dataset1_train_h39",
+    "dataset1_train_h395",
+    "dataset1_train_h41",
+    "dataset1_train_h424",
+    "dataset1_train_h436",
+    "dataset1_train_h51",
+    "dataset1_train_y3",
+    "dataset1_validation_h1",
+    "dataset1_validation_h108",
+    "dataset1_validation_h109",
+    "dataset1_validation_h122",
+    "dataset1_validation_h128",
+    "dataset1_validation_h134",
+    "dataset1_validation_h144",
+    "dataset1_validation_h145",
+    "dataset1_validation_h146",
+    "dataset1_validation_h170",
+    "dataset1_validation_h173",
+    "dataset1_validation_h190",
+    "dataset1_validation_h21",
+    "dataset1_validation_h223",
+    "dataset1_validation_h228",
+    "dataset1_validation_h238",
+    "dataset1_validation_h246",
+    "dataset1_validation_h253",
+    "dataset1_validation_h277",
+    "dataset1_validation_h279",
+    "dataset1_validation_h291",
+    "dataset1_validation_h31",
+    "dataset1_validation_h45",
+    "dataset1_validation_h71",
+    "dataset1_validation_h78",
+    "dataset1_validation_h89",
+    "dataset2_150a5599_img",
+    "dataset2_3822237b_img",
+    "dataset2_5bb4943f_img",
+    "dataset2_6d4ff308_img",
+    "dataset2_76aec341_img",
+    "dataset2_8dd741ed_img",
+    "dataset2_bcbec32d_img",
+    "dataset2_e977cf36_img",
+    "dataset2_ea1a9d11_img",
+    "dataset2_f3e8f7f8_img",
+    "dataset2_fbdae91f_img"
+  ],
+  "exclusions": [
+    {
+      "sample_id": "dataset1_train_h113",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h115",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h117",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h120",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h187",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h24",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h303",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h34",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h39",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h395",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h41",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h424",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h436",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_h51",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_train_y3",
+      "reason": "Label Points Wrong Way Round"
+    },
+    {
+      "sample_id": "dataset1_validation_h1",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h108",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h109",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h122",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h128",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h134",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h144",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h145",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h146",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h170",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h173",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h190",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h21",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h223",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h228",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h238",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h246",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h253",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h277",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h279",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h291",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h31",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h45",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h71",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h78",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset1_validation_h89",
+      "reason": "Known Frog-Leg Views"
+    },
+    {
+      "sample_id": "dataset2_150a5599_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_3822237b_img",
+      "reason": "Lots of Ortho Implants"
+    },
+    {
+      "sample_id": "dataset2_5bb4943f_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_6d4ff308_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_76aec341_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_8dd741ed_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_bcbec32d_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_e977cf36_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_ea1a9d11_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_f3e8f7f8_img",
+      "reason": "Wrong Body Part"
+    },
+    {
+      "sample_id": "dataset2_fbdae91f_img",
+      "reason": "Wrong Body Part"
+    }
+  ]
+}
